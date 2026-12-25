@@ -21,12 +21,12 @@ Hands-on tutorials on fine-tuning various LLMs using different fine-tuning techn
 ## Reasoning Fine-Tunning ##
 * [Fine-Tuning DeepSeek R1 on Reasoning Task with Unsloth [Part 1]](https://open.substack.com/pub/youssefh/p/fine-tuning-deepseek-r1-on-reasoning?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
 * [Fine-Tuning DeepSeek R1 on Reasoning Task with Unsloth [Part 2]](https://open.substack.com/pub/youssefh/p/fine-tuning-deepseek-r1-on-reasoning-2d2?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
-* [Gemma 3 Financial Reasoning Fine-Tuning](https://open.substack.com/pub/youssefh/p/gemma-3-fine-tuning-crash-course?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
-* [Gemma 3 Medical Reasoning Fine-Tuning](https://open.substack.com/pub/youssefh/p/gemma-3-reasoning-fine-tuning-crash?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
+* [Gemma 3 Financial Reasoning Fine-Tuning](https://todatabeyond.com/blog/gemma-3-fine-tuning-crash-course-2-financial-reasoning-fine-tuning)
+* [Gemma 3 Medical Reasoning Fine-Tuning](https://todatabeyond.com/blog/gemma-3-reasoning-fine-tuning-crash-course-1-medical-reasoning)
 * [Gemma 3 Reasoning Fine-Tuning with GRPO [Part 1] ](https://open.substack.com/pub/youssefh/p/gemma-3-reasoning-fine-tuning-with?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
 * [Gemma 3 Reasoning Fine-Tuning with GRPO [Part 2] ](https://open.substack.com/pub/youssefh/p/gemma-3-reasoning-fine-tuning-with-4a0?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
-* [Qwen 3 Mathematical Reasoning Fine Tuning with GRPO Technique #1](https://open.substack.com/pub/youssefh/p/qwen-3-mathematical-reasoning-fine?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
-* [Qwen 3 Mathematical Reasoning Fine Tuning with GRPO Technique #2](https://open.substack.com/pub/youssefh/p/qwen-3-mathematical-reasoning-fine-221?r=1sqbmi&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false)
+* [Qwen 3 Mathematical Reasoning Fine Tuning with GRPO Technique #1](https://todatabeyond.com/blog/qwen-3-mathematical-reasoning-fine-tuning-with-grpo-technique-1)
+* [Qwen 3 Mathematical Reasoning Fine Tuning with GRPO Technique #2](https://todatabeyond.com/blog/qwen-3-mathematical-reasoning-fine-tuning-with-grpo-technique-2)
  
 ## Fine-Tunning Frameworks ##
 * [Fine-Tuning a Small Language Model with PEFT to Generate Midjourney Prompts](https://todatabeyond.com/blog/fine-tuning-small-language-model-peft-midjourney-prompts)
